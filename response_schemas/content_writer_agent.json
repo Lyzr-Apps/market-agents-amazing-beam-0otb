@@ -1,0 +1,17 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "69a296ccdd5a942ec2a6e74e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "title": "string",
+    "meta_title": "string",
+    "meta_description": "string",
+    "content_body": "string",
+    "word_count": "string",
+    "readability_score": "string",
+    "keywords_used": ["string"],
+    "cta_suggestions": ["string"]
+  }
+}

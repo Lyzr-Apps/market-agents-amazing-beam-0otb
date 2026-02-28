@@ -1,0 +1,48 @@
+{
+  "agents": {
+    "content_production_manager": {
+      "agent_id": "69a296e23ce1cadc5d8c9929",
+      "name": "Content Production Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-5.1",
+      "managed_agents": [
+        "69a296cb0082f39a3a37ce57",
+        "69a296ccbb857be96e3e20ef",
+        "69a296ccdd5a942ec2a6e74e"
+      ]
+    },
+    "topic_research_agent": {
+      "agent_id": "69a296cb0082f39a3a37ce57",
+      "name": "Topic Research Agent",
+      "type": "sub_agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "seo_analyst_agent": {
+      "agent_id": "69a296ccbb857be96e3e20ef",
+      "name": "SEO Analyst Agent",
+      "type": "sub_agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "content_writer_agent": {
+      "agent_id": "69a296ccdd5a942ec2a6e74e",
+      "name": "Content Writer Agent",
+      "type": "sub_agent",
+      "provider": "openai",
+      "model": "gpt-5.2"
+    },
+    "graphic_generator_agent": {
+      "agent_id": "69a296f1ad98307a3fb27988",
+      "name": "Graphic Generator Agent",
+      "type": "independent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "has_image_output": true,
+      "image_output_config": {
+        "model": "dall-e-3"
+      }
+    }
+  }
+}

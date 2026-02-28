@@ -1,0 +1,15 @@
+{
+  "agent_name": "Topic Research Agent",
+  "agent_id": "69a296cb0082f39a3a37ce57",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "research_summary": "string",
+    "key_insights": ["string"],
+    "competitor_angles": ["string"],
+    "trending_subtopics": ["string"],
+    "data_points": ["string"],
+    "content_gaps": ["string"]
+  }
+}

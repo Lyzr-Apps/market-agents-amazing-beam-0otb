@@ -1,0 +1,124 @@
+{
+  "agent_name": "Content Production Manager",
+  "agent_id": "69a296e23ce1cadc5d8c9929",
+  "description": "Coordinates research, SEO analysis, and content writing sub-agents; routes the content brief, aggregates all outputs into a unified content package for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "research": {
+      "research_summary": "string",
+      "key_insights": [
+        "string"
+      ],
+      "competitor_angles": [
+        "string"
+      ],
+      "trending_subtopics": [
+        "string"
+      ],
+      "data_points": [
+        "string"
+      ],
+      "content_gaps": [
+        "string"
+      ]
+    },
+    "seo": {
+      "search_intent": "string",
+      "primary_keywords": [
+        "string"
+      ],
+      "secondary_keywords": [
+        "string"
+      ],
+      "semantic_clusters": [
+        "string"
+      ],
+      "meta_title": "string",
+      "meta_description": "string",
+      "heading_structure": [
+        "string"
+      ],
+      "optimization_tactics": [
+        "string"
+      ],
+      "recommended_word_count": "string",
+      "snippet_opportunities": [
+        "string"
+      ]
+    },
+    "content": {
+      "title": "string",
+      "meta_title": "string",
+      "meta_description": "string",
+      "content_body": "string",
+      "word_count": "string",
+      "readability_score": "string",
+      "keywords_used": [
+        "string"
+      ],
+      "cta_suggestions": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "research": {
+      "research_summary": "sample string",
+      "key_insights": [
+        "sample string"
+      ],
+      "competitor_angles": [
+        "sample string"
+      ],
+      "trending_subtopics": [
+        "sample string"
+      ],
+      "data_points": [
+        "sample string"
+      ],
+      "content_gaps": [
+        "sample string"
+      ]
+    },
+    "seo": {
+      "search_intent": "sample string",
+      "primary_keywords": [
+        "sample string"
+      ],
+      "secondary_keywords": [
+        "sample string"
+      ],
+      "semantic_clusters": [
+        "sample string"
+      ],
+      "meta_title": "sample string",
+      "meta_description": "sample string",
+      "heading_structure": [
+        "sample string"
+      ],
+      "optimization_tactics": [
+        "sample string"
+      ],
+      "recommended_word_count": "sample string",
+      "snippet_opportunities": [
+        "sample string"
+      ]
+    },
+    "content": {
+      "title": "sample string",
+      "meta_title": "sample string",
+      "meta_description": "sample string",
+      "content_body": "sample string",
+      "word_count": "sample string",
+      "readability_score": "sample string",
+      "keywords_used": [
+        "sample string"
+      ],
+      "cta_suggestions": [
+        "sample string"
+      ]
+    }
+  }
+}
